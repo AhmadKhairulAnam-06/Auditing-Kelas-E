@@ -1,3 +1,1 @@
-# Auditing-Kelas-E
-Ahmad Khairul Anam
-12030124120015
+# Pengauditan dan Asurans 2_Kelas E_Ahmad Khairul Anam
